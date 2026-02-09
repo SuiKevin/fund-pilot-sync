@@ -1,0 +1,5 @@
+akshare
+pandas_datareader
+supabase
+pandas
+requests
